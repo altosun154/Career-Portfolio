@@ -1,13 +1,19 @@
 /*
   Michael Wei — portfolio stylesheet
-  Lab 2: core styles only. No CSS Grid or Flexbox anywhere in this file —
-  layout stays in normal block flow, with inline-block used only for the
-  nav links. Palette: Ink Black, Glaucous, Powder Blue, Pale Sky, Alabaster Grey.
+
+  Built on top of Water.css (classless, loaded in index.html before this
+  file). Water.css supplies the base styles for bare semantic HTML
+  (body, headings, links, tables, forms, etc.) by reading its own set of
+  CSS custom properties. Section 1 below feeds Water those properties
+  from our own color tokens, so Water's base styling follows our palette
+  and our dark/light toggle, without us re-declaring Water's base rules.
+  Everything after that is custom component styling Water doesn't cover:
+  the header/nav, theme toggle, project grid, and responsive table.
 */
 
 /* ---------------------------------------------------------------------
-   1. Custom properties — the color palette and type scale live here so
-   the rest of the file (and any future lab) can just reference tokens.
+   1. Custom properties — our palette, plus a map from our tokens onto
+   Water.css's own variable names so Water's base styles pick it up.
 ----------------------------------------------------------------------*/
 :root {
   /* Coolors palette: Ink Black, Glaucous, Powder Blue, Pale Sky, Alabaster Grey */
@@ -25,13 +31,33 @@
   --font-body: "Inter", -apple-system, sans-serif;
   --radius: 14px;
   --shadow: 0 10px 28px rgba(4, 8, 15, 0.14);
+
+  /* Water.css variables, mapped onto our tokens above */
+  --background-body: var(--color-bg);
+  --background: var(--color-surface);
+  --background-alt: var(--color-accent-soft);
+  --selection: var(--color-accent-soft);
+  --text-main: var(--color-ink);
+  --text-bright: var(--color-accent);
+  --text-muted: var(--color-ink-soft);
+  --links: var(--color-link);
+  --focus: var(--color-accent);
+  --border: var(--color-border);
+  --code: var(--color-ink);
+  --button-hover: var(--color-accent-soft);
+  --scrollbar-thumb: var(--color-border);
+  --scrollbar-thumb-hover: var(--color-accent);
+  --form-placeholder: var(--color-ink-soft);
+  --form-text: var(--color-ink);
+  --highlight: var(--color-accent-soft);
 }
 
 /* ---------------------------------------------------------------------
    1b. Dark mode — same tokens, inverted palette. Toggled by theme.js
-   setting data-theme="dark" on <html>; every rule below just reuses
-   the custom properties already in use, so nothing past this block
-   needs to know dark mode exists.
+   setting data-theme="dark" on <html>. Only the --color-* tokens are
+   overridden here; every Water variable and every rule below just
+   references those tokens, so dark mode reaches Water's base styles
+   too without repeating anything.
 ----------------------------------------------------------------------*/
 :root[data-theme="dark"] {
   --color-bg: #0f1720;
@@ -46,20 +72,13 @@
 }
 
 /* ---------------------------------------------------------------------
-   2. Reset + base type (type selectors)
+   2. Base type adjustments Water.css doesn't cover (our own fonts)
 ----------------------------------------------------------------------*/
-* {
-  box-sizing: border-box;
-}
-
 html {
   scroll-behavior: smooth;
 }
 
 body {
-  margin: 0;
-  background: var(--color-bg);
-  color: var(--color-ink);
   font-family: var(--font-body);
   font-size: 17px;
   line-height: 1.65;
@@ -70,7 +89,6 @@ h2,
 h3,
 h4 {
   font-family: var(--font-heading);
-  color: var(--color-accent);
   line-height: 1.15;
   margin-top: 0;
 }
@@ -100,11 +118,6 @@ h4 {
 
 p {
   max-width: 68ch;
-  color: var(--color-ink);
-}
-
-a {
-  color: var(--color-link);
 }
 
 a:hover {

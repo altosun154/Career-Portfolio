@@ -22,6 +22,9 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <!-- Water.css: classless base styles for bare semantic HTML -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2/out/light.min.css">
+        <!-- Our own overrides load after, so they win -->
         <link rel="stylesheet" href="styles.css">
         <!-- Runs immediately (no defer) so the right theme is set before first paint -->
         <script src="theme.js"></script>
@@ -53,10 +56,10 @@
         <main id="main">
             <!-- Hero / intro -->
             <section id="intro" aria-labelledby="intro-heading">
-                <h1 id="intro-heading">Hi, I'm Michael. I take ideas from user research to products people actually enjoy using.</h1>
-                <p>I'm an Information Science student at <a href="https://msu.edu/">Michigan State University</a> working at the intersection of UX research and front-end development: user interviews and wireframes on one end, deployed and accessible websites on the other. Right now I'm a Software Development Intern at <abbr title="Technical Consulting &amp; Research, Inc.">TCR</abbr>, and the project lead on a Digital SAT practice platform built for a real test-prep center.</p>
-                <p><strong>Open to entry-level UX/UI design and front-end development roles.</strong></p>
-                <p><a href="#projects">See what I've built</a> or <a href="#contact">say hi</a>.</p>
+                <h1 id="intro-heading">Hi, I'm Michael. I build software for the people who actually have to use it.</h1>
+                <p>I'm an Information Science student at <a href="https://msu.edu/">Michigan State University</a>. Right now I'm a Software Development Intern at <abbr title="Technical Consulting &amp; Research, Inc.">TCR</abbr>, the lead developer on a Digital SAT practice platform built for a real test-prep center, and a researcher studying how people talk to AI when they're stressed.</p>
+                <p><strong>Open to software and research roles.</strong></p>
+                <p><a href="#projects">See how I design for real people</a>, or <a href="#contact">let's talk</a>.</p>
             </section>
 
             <!-- About -->
@@ -106,31 +109,33 @@
                 <h2 id="projects-heading">Projects</h2>
                 <p>Three things I've built. Each one started with a specific person or group who needed it.</p>
 
-                <article aria-labelledby="project-sat">
-                    <h3 id="project-sat">Digital SAT Practice Platform</h3>
-                    <p>A mock Digital SAT that looks and behaves like the real exam, built for Triumph Training Center, a Michigan test-prep center. Students take full practice tests, and instructors get analytics showing where each student is losing points.</p>
+                <article aria-labelledby="project-bench">
+                    <h3 id="project-bench">Final Ergonomic Bench: Redesigning the MSU Classroom Seat</h3>
+                    <p>A modular four-person classroom bench with built-in storage, a footrest, and personal seating profiles you load by scanning your student ID. We took it from 35 brainstormed concepts through cardboard prototypes, a companion web app, and usability testing, then redesigned it based on what students told us.</p>
+                    <figure>
+                        <img src="images/3F8497D4-A604-4E6B-A5C7-909578A5CC17_1_105_c.jpeg" alt="An early low-fidelity cardboard mockup of the bench frame, built from mailing boxes and tape before the four-seat layout was locked in" width="768" height="1024">
+                        <figcaption>One of our early cardboard mockups, used to work out size and layout before building the full four-seat bench.</figcaption>
+                    </figure>
                     <dl>
                         <dt>My role</dt>
-                        <dd>Project lead and developer on a three-person team through the Claude AI Club at MSU</dd>
+                        <dd>Contributed across the full process on a four-person team; built the virtual interactive prototypes, the Smart Chair web app and the on-chair control panel</dd>
                         <dt>Timeline</dt>
-                        <dd><time datetime="2026-02">February 2026</time> to present</dd>
+                        <dd>MI 420: Prototyping, Michigan State University, <time datetime="2026-09">Fall 2026</time></dd>
                         <dt>Built with</dt>
-                        <dd>Python, Flask, HTML, CSS, JavaScript, Supabase PostgreSQL for the database, backend and frontend both deployed on Render</dd>
+                        <dd>Figma, Google Slides, Claude for interactive prototypes and the animated demo video, cardboard, popsicle sticks, foam</dd>
                     </dl>
                     <h4>What it does</h4>
                     <ul>
-                        <li>Adapts like the real test: everyone gets the same first module, then the backend grades it and routes the student to a harder or easier second module.</li>
-                        <li>Scores tests on the 200 to 800 scale using item response theory, so a score reflects which questions you got right and not only how many.</li>
-                        <li>Gives students, instructors, and parents different views through role-based access control.</li>
-                        <li>Has an admin dashboard for assigning tests, and a PDF/DOCX importer that parses the client's question files straight into the practice bank.</li>
+                        <li>Each seat has a cushioned back, a fold-out desk, a cup holder, a pull-out footrest, a bag cubby, and coat hooks.</li>
+                        <li>Scanning your student ID loads a saved seating profile: Study, Relax, or Stand mode.</li>
+                        <li>A companion web app and an on-chair control panel let you set preferences ahead of time and adjust the chair on the fly.</li>
                     </ul>
                     <h4>What I learned</h4>
                     <ul>
-                        <li>It's hard to work virtually with a group of people when not everyone has the same goal.</li>
-                        <li>Keeping the adaptive rules in plain Python, separate from the database, made them easy to test and easy to explain to the client.</li>
-                        <li>Having a real client changes everything. "Done" means the instructor can use it on Monday, not that it works on my laptop.</li>
+                        <li>You don't need a finished product to get useful feedback. Cardboard mockups and a storyboard were enough to talk through size, layout, and the whole experience.</li>
+                        <li>We tested the interactive control panel on an iPad held next to a regular classroom chair, which is how we learned the on-chair screen was too distracting and that "logging out" felt like a hassle.</li>
+                        <li>Our first design scored 56.5 on the System Usability Scale, below the common benchmark of about 68, so we cut the screen entirely and moved setup to a phone or laptop, leaving the chair itself with simple physical buttons.</li>
                     </ul>
-                    <p>Code: <a href="https://github.com/altosun154/SAT-Backend">backend on GitHub</a> and <a href="https://github.com/altosun154/SAT-Frontend">frontend on GitHub</a>.</p>
                 </article>
 
                 <article aria-labelledby="project-smash">

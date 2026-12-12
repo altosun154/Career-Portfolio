@@ -1,14 +1,3 @@
-// Dark/light mode toggle.
-//
-// This file does two separate jobs on purpose:
-//
-// 1. The very first few lines run immediately, the moment this script
-//    tag is hit in <head> — before the browser has painted anything.
-//    That's what stops a "flash" of the wrong theme: by the time the
-//    page is visible, data-theme is already set correctly.
-// 2. Everything inside the DOMContentLoaded listener wires up the
-//    toggle button itself, which can only happen once the button
-//    actually exists in the page.
 
 (function applyStoredTheme() {
   var stored = null;

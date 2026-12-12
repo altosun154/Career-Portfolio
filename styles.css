@@ -79,6 +79,8 @@ html {
 }
 
 body {
+  max-width: none;
+  margin: 0;
   font-family: var(--font-body);
   font-size: 17px;
   line-height: 1.65;
@@ -458,10 +460,7 @@ td {
   vertical-align: top;
 }
 
-/* Mobile baseline: the table has no room for 4 real columns on a
-   phone, so it's presented as a stack of cards instead — one per
-   row — rather than letting anything scroll sideways. The real
-   <table> layout comes back at 768px and up. */
+
 thead {
   display: none;
 }

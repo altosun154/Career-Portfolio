@@ -1,6 +1,6 @@
 # Career Portfolio
 
-Michael Wei's personal portfolio site, built for a semester-long web development class at Michigan State University. Live at [michaelweisportfolio.netlify.app](https://michaelweisportfolio.netlify.app/).
+Michael Wei's personal portfolio site. Live at [michaelweisportfolio.netlify.app](https://michaelweisportfolio.netlify.app/).
 
 ## Built with
 

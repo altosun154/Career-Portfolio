@@ -110,15 +110,15 @@
                 <p>Three things I've built. Each one started with a specific person or group who needed it.</p>
 
                 <article aria-labelledby="project-bench">
-                    <h3 id="project-bench">Final Ergonomic Bench: Redesigning the MSU Classroom Seat</h3>
-                    <p>A modular four-person classroom bench with built-in storage, a footrest, and personal seating profiles you load by scanning your student ID. We took it from 35 brainstormed concepts through cardboard prototypes, a companion web app, and usability testing, then redesigned it based on what students told us.</p>
+                    <h3 id="project-bench">Ergonomic Bench: Redesigning the MSU Classroom Seat</h3>
+                    <p>A modular four-person classroom bench with built-in storage, a footrest, and personal seating profiles you load by scanning your student ID. With teammates Michelle Parson, Jason Cox, and Zilong Zhuang, we took it from 35 brainstormed concepts through cardboard prototypes, a companion web app, and usability testing, then redesigned it based on what students told us.</p>
                     <figure>
                         <img src="images/3F8497D4-A604-4E6B-A5C7-909578A5CC17_1_105_c.jpeg" alt="An early low-fidelity cardboard mockup of the bench frame, built from mailing boxes and tape before the four-seat layout was locked in" width="768" height="1024">
                         <figcaption>One of our early cardboard mockups, used to work out size and layout before building the full four-seat bench.</figcaption>
                     </figure>
                     <dl>
                         <dt>My role</dt>
-                        <dd>Contributed across the full process on a four-person team; built the virtual interactive prototypes, the Smart Chair web app and the on-chair control panel</dd>
+                        <dd>Four-person team (Michelle Parson, Jason Cox, Zilong Zhuang, and me); I sketched concepts during ideation, including one the final design is based on, built the cardboard prototype shown above, and built the virtual interactive prototype</dd>
                         <dt>Timeline</dt>
                         <dd>MI 420: Prototyping, Michigan State University, <time datetime="2026-09">Fall 2026</time></dd>
                         <dt>Built with</dt>
@@ -138,28 +138,35 @@
                     </ul>
                 </article>
 
-                <article aria-labelledby="project-smash">
-                    <h3 id="project-smash">Smashbros</h3>
-                    <p>A for-fun project to play one-v-one tournaments with friends. It runs brackets and live character drafts, and keeps a rating for every player and every character they play.</p>
+                <article aria-labelledby="project-robot">
+                    <h3 id="project-robot">MSU Robot Career Assistant</h3>
+                    <p>MSU students mostly don't think to use Career Services, so with teammates Hannah A., Alan B., and Iraj T., we put career help physically in their path instead: a voice-controlled campus robot that shows a web app on its screen for finding jobs, practicing interviews, and connecting with alumni, no touchscreen or typing needed.</p>
                     <figure>
-                        <img src="images/portfolio-login.png" alt="Smashbros login screen, listing player profiles kai, leap, rith, and vyro plus an option to add a new player" width="1440" height="900">
-                        <figcaption>The current login screen, where everyone in our group picks their profile before a game night.</figcaption>
+                        <img src="images/robot-career-assistant-prototype.jpg" alt="Cardboard prototype of the robot: a taped-on box head with a drawn-on face sitting on a body box with a tablet screen cut into the front" width="824" height="1920">
+                        <figcaption>Our cardboard prototype, with a tablet in the body standing in for the final screen.</figcaption>
                     </figure>
                     <dl>
                         <dt>My role</dt>
-                        <dd>Solo developer</dd>
+                        <dd>Four-person team (Hannah A., Alan B., Iraj T., and me); I built the web app running on the robot's screen and helped proctor usability test sessions</dd>
                         <dt>Timeline</dt>
-                        <dd><time datetime="2026-03">March 2026</time> to present, more than 300 commits so far</dd>
+                        <dd>MI 420: Prototyping, Michigan State University, <time datetime="2026-09">Fall 2026</time></dd>
                         <dt>Built with</dt>
-                        <dd>Python, FastAPI, SQLAlchemy, PostgreSQL on Supabase, Next.js, React, WebSockets</dd>
+                        <dd>Figma, HTML, CSS, JavaScript, Netlify, cardboard, a tablet</dd>
                     </dl>
-                    <h4>What I learned</h4>
+                    <h4>What it does</h4>
                     <ul>
-                        <li>It takes way more code and time to get something to look and work like I envision it.</li>
-                        <li>I rewrote all 14 pages of the original plain HTML and JavaScript frontend in React, checking each new page side by side with the old one. Slow, but nothing broke for the people using it.</li>
-                        <li>Live features like the draft room need WebSockets, and they fail in more interesting ways than a normal page load.</li>
+                        <li>Everything is voice-activated: you speak to navigate the menu and move between screens, there's no touchscreen or keyboard on the robot itself.</li>
+                        <li>Find jobs: browse and compare internships by field, then scan a QR code to apply.</li>
+                        <li>Practice with me: timed interview practice.</li>
+                        <li>Application help: a resume builder, resume tips, and an interview question bank.</li>
+                        <li>Alumni finder: get matched with MSU alumni.</li>
+                        <li>Career resources: Career Services info, an events calendar, and QR codes to add things to your phone.</li>
+                        <li>Campus events: browse and save events.</li>
                     </ul>
-                    <p><a href="https://bracket-self.vercel.app">Visit the live site</a> or <a href="https://github.com/altosun155-kai/Smahbros">read the code on GitHub</a>.</p>
+                    <h4>What I learned</h4>
+                    <p>The biggest lesson from this project is that something that seems obvious to the person who built it can still confuse the person using it. While we were building the robot's interface, everything made sense to us: we knew what every button did, where each QR code led, and how to get back to the home screen. Testing showed how much of that only existed in our heads.</p>
+                    <p>Every participant hesitated at the QR codes because nothing told them what scanning would do. One asked whether a link would send them to LinkedIn. Another couldn't figure out how to book a session with an alumnus and said that since the QR code didn't mention booking, they didn't think it was there. That person also noticed there was no back button, which none of us had caught because we never got lost.</p>
+                    <p>Now when I build something, I try to assume the user knows nothing I know. Labels should say exactly what will happen, every screen needs a way out, and if I have to explain how something works, the design isn't doing its job yet. The interview practice flow tested with no issues, and it was also the simplest part of the app. I don't think that's a coincidence.</p>
                 </article>
 
                 <article aria-labelledby="project-100t">
@@ -189,13 +196,14 @@
                         <li>When your data comes from scraping someone else's site, you don't control your most important dependency. I had to build every request to expect failure.</li>
                         <li>One rate-limited request used to take down the whole page. Switching to <code>Promise.allSettled</code> means one team's data can fail while the rest still load.</li>
                         <li>An empty result is better than a crash.</li>
-                    </ul> 
+                    </ul>
                     <p><a href="https://100thieves-esportstracker.vercel.app">Visit the live tracker</a>.</p>
                 </article>
 
                 <details>
                     <summary>Earlier projects</summary>
                     <ul>
+                        <li><strong><a href="https://bracket-self.vercel.app">Smashbros</a>:</strong> a one-v-one tournament tracker for friend group game nights, with live brackets, character drafts, and player ratings.</li>
                         <li><strong>Conversational chatbot:</strong> a speech-based AI chatbot that listens to your voice and answers out loud.</li>
                         <li><strong>First-person shooter:</strong> a zombie survival game where you collect ammo, reload at the right moment, and hold out against waves that keep getting harder.</li>
                         <li><strong>Battleship:</strong> a two-player version with a live board that marks hits, misses, and sunk ships as you play.</li>
